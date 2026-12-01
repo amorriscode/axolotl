@@ -3,7 +3,7 @@
 use anchor_lang::prelude::*;
 use anchor_spl::token_interface::{Mint, TokenAccount, TokenInterface};
 
-declare_id!("AU6PWDE1vrLgrcJpFvhWwDupTVHASu1jEwKTCX5NUsr1");
+declare_id!("6yrEn2kk9Fme7BgHLTrkfJLBCRCkYNskuttXHLJqgx8x");
 
 fn step(value: u64) -> Result<u64> {
     return Ok(value.checked_add(1u64).ok_or(AxolotlError::ArithmeticOverflow)?);
