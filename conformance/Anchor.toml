@@ -1,13 +1,13 @@
 [toolchain]
 anchor_version = "1.2.2"
-solana_version = "4.1.2"
+solana_version = "4.4.2"
 
 [features]
 resolution = true
 skip-lint = false
 
 [programs.localnet]
-conformance = "AU6PWDE1vrLgrcJpFvhWwDupTVHASu1jEwKTCX5NUsr1"
+conformance = "FwZa85hNfvzs5A9iYj1DegiUXAFjDd7jJ4aBaXQDu1Rz"
 
 [provider]
 cluster = "localnet"
