@@ -1,10 +1,10 @@
 {
-  "generated": "2026-10-29",
-  "passed": 50,
-  "failed": 0,
+  "generated": "2026-12-21",
+  "passed": 0,
+  "failed": 50,
   "unsupported": 0,
   "total": 50,
-  "passRate": 100,
+  "passRate": 0,
   "anchor": "1.2.2",
   "solana": "4.1.2",
   "runtime": "litesvm 1.6.1",
@@ -13,350 +13,350 @@
       "id": "counter.lifecycle",
       "group": "Examples",
       "feature": "Counter init, has_one, and checked add",
-      "status": "pass",
+      "status": "fail",
       "detail": "examples/counter"
     },
     {
       "id": "counter.errors",
       "group": "Examples",
       "feature": "Signer and custom error constraints",
-      "status": "pass",
+      "status": "fail",
       "detail": "examples/counter"
     },
     {
       "id": "token.vault",
       "group": "Tokens",
       "feature": "SPL Token transfer_checked, including a PDA signer",
-      "status": "pass",
+      "status": "fail",
       "detail": "examples/token-vault"
     },
     {
       "id": "token.vault-owner",
       "group": "Tokens",
       "feature": "token::authority rejects the wrong destination",
-      "status": "pass",
+      "status": "fail",
       "detail": "examples/token-vault"
     },
     {
       "id": "pda.profile",
       "group": "PDAs",
       "feature": "PDA seeds, stored bump, bytes32, and events",
-      "status": "pass",
+      "status": "fail",
       "detail": "examples/pda-profile"
     },
     {
       "id": "cpi.relay",
       "group": "CPI",
       "feature": "CPI into another Anchor program",
-      "status": "pass",
+      "status": "fail",
       "detail": "examples/cpi"
     },
     {
       "id": "accounts.init",
       "group": "Accounts",
       "feature": "init, payer, rent exemption, program ownership",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "accounts.close",
       "group": "Accounts",
       "feature": "close returns lamports",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "control.if",
       "group": "Language",
       "feature": "if / else",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "control.loop",
       "group": "Language",
       "feature": "Bounded for loop",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "cpi.system",
       "group": "CPI",
       "feature": "System program transfer",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "types.scalars",
       "group": "Types",
       "feature": "u8, u16, u32, u64, i64, bool, bytes32",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "sysvar.clock",
       "group": "Sysvars",
       "feature": "Clock sysvar",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "sysvar.rent",
       "group": "Sysvars",
       "feature": "Rent sysvar minimum_balance",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "types.string",
       "group": "Types",
       "feature": "String arguments, require, and log",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "types.pubkey",
       "group": "Types",
       "feature": "Pubkey instruction arguments",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "events.emit",
       "group": "Events",
       "feature": "Anchor events in transaction logs",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "pda.mixed",
       "group": "PDAs",
       "feature": "Seeds from constants, args, and account keys",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "control.for-continue",
       "group": "Language",
       "feature": "continue inside for runs the increment",
-      "status": "pass",
+      "status": "fail",
       "detail": "Ten iterations, skip one, counter ends at 9."
     },
     {
       "id": "idl.match",
       "group": "IDL",
       "feature": "Anchor IDL discriminators, events, and error codes",
-      "status": "pass",
+      "status": "fail",
       "detail": "packages/compiler"
     },
     {
       "id": "lang.while",
       "group": "Language",
       "feature": "while loops and scalar helper functions",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "lang.continue",
       "group": "Language",
       "feature": "continue",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "lang.break",
       "group": "Language",
       "feature": "break",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "accounts.optional",
       "group": "Accounts",
       "feature": "Optional accounts",
-      "status": "pass",
+      "status": "fail",
       "detail": "Absent accounts are the program id. present() guards the body."
     },
     {
       "id": "accounts.remaining",
       "group": "Accounts",
       "feature": "Remaining accounts",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "accounts.nested",
       "group": "Types",
       "feature": "Nested structs, Str, Vec, and unit enums",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "accounts.realloc",
       "group": "Accounts",
       "feature": "realloc",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "sysvar.other",
       "group": "Sysvars",
       "feature": "EpochSchedule and the instructions sysvar",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "tokens.ata",
       "group": "Tokens",
       "feature": "Associated token account creation inside the program",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "events.cpi",
       "group": "Events",
       "feature": "emit_cpi self-CPI events",
-      "status": "pass",
+      "status": "fail",
       "detail": "Decoded from the inner instruction. Anchor 1.2 does not sol_log_data these."
     },
     {
       "id": "cpi.return-data",
       "group": "CPI",
       "feature": "CPI return data",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "cpi.multi-signer",
       "group": "CPI",
       "feature": "Multiple PDA signers in one CPI",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "types.u128",
       "group": "Types",
       "feature": "u128 account fields",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "math.div",
       "group": "Language",
       "feature": "Checked division",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "accounts.has-one",
       "group": "Accounts",
       "feature": "has_one constraint failure",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "math.overflow",
       "group": "Language",
       "feature": "Checked addition overflow",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "pda.mismatch",
       "group": "PDAs",
       "feature": "PDA seeds constraint failure",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "accounts.owner",
       "group": "Accounts",
       "feature": "owner constraint",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "accounts.address",
       "group": "Accounts",
       "feature": "address constraint",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "accounts.constraint",
       "group": "Accounts",
       "feature": "constraint expressions",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "pda.external",
       "group": "PDAs",
       "feature": "seeds::program",
-      "status": "pass",
+      "status": "fail",
       "detail": "PDA derived under the echo program."
     },
     {
       "id": "args.dynamic",
       "group": "Types",
       "feature": "Option and unsized Vec instruction arguments",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "lang.match",
       "group": "Language",
       "feature": "switch on unit enums",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "types.enum-data",
       "group": "Types",
       "feature": "Data-carrying enums and match",
-      "status": "pass",
+      "status": "fail",
       "detail": "Discriminated unions lower to Anchor enums with fields."
     },
     {
       "id": "crypto.ed25519",
       "group": "Runtime",
       "feature": "ed25519 precompile via the instructions sysvar",
-      "status": "pass",
+      "status": "fail",
       "detail": "Indexes other than this instruction do not count, even when the bytes are present."
     },
     {
       "id": "crypto.secp256k1",
       "group": "Runtime",
       "feature": "secp256k1 precompile via the instructions sysvar",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "accounts.executable",
       "group": "Accounts",
       "feature": "executable constraint",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "tokens.constraints",
       "group": "Tokens",
       "feature": "token::mint and token::authority",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "tokens.associated",
       "group": "Tokens",
       "feature": "associated_token mint and authority",
-      "status": "pass",
+      "status": "fail",
       "detail": "conformance"
     },
     {
       "id": "accounts.zero",
       "group": "Accounts",
       "feature": "zero constraint",
-      "status": "pass",
+      "status": "fail",
       "detail": "The client creates the account. The program writes the discriminator."
     }
   ]
